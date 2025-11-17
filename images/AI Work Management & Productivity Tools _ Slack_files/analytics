@@ -1,0 +1,30 @@
+
+function piResponse() {
+		piSetCookie('visitor_id755253', '1787099032', 3650);
+			piSetCookie('visitor_id755253-hash', '3a6f80971be9f7b4132f9beb248793fe24f32bcd1834abb3abb2646ea8bd81f2d55b6a7de8dba38316ab468eaf12a0300b1c5c95', 3650);
+		
+		if (document.location.protocol != "https:" || (document.location.protocol == "https:" && true)) {
+		var analytics_link = document.location.protocol + "//" + "campaign.slackhq.com/analytics?";
+		pi.tracker.visitor_id='1787099032';
+
+				pi.tracker.visitor_id_sign='3a6f80971be9f7b4132f9beb248793fe24f32bcd1834abb3abb2646ea8bd81f2d55b6a7de8dba38316ab468eaf12a0300b1c5c95';
+		
+				pi.tracker.campaign_id='2520';
+		
+		var variables = 'conly=true';
+		for (property in pi.tracker) {
+					variables += "&" + property + "=" + encodeURIComponent(pi.tracker[property]);
+				}
+		var headID = document.getElementsByTagName("head")[0];
+		piScriptObj[piScriptNum] = document.createElement('script');
+		piScriptObj[piScriptNum].type = 'text/javascript';
+		piScriptObj[piScriptNum].src = analytics_link + variables;
+		headID.appendChild(piScriptObj[piScriptNum]);
+		piScriptObj[piScriptNum].onload = function() { return; }
+	}
+	}
+piResponse();
+
+
+
+

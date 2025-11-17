@@ -1,0 +1,17 @@
+(function(){
+  window['optimizely'] = window['optimizely'] || [];
+  window['optimizely'].push(['activateGeoDelayedExperiments', {
+    'location':{
+      'city': "POKHARA",
+      'continent': "AS",
+      'country': "NP",
+      'region': "P4",
+      'dma': ""
+    },
+    'ip':"103.124.96.186"
+  }]);
+})
+
+()
+
+;
